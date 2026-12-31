@@ -39,7 +39,7 @@ The first run downloads the Whisper model `small`. `--model large-v3` is slower 
 
 ## Licence
 
-[MIT](LICENSE). The speech recognition is [faster-whisper](https://github.com/SYSTRAN/faster-whisper). Much of the code was written by AI coding agents (Claude Code and Codex) under my direction.
+[MIT](LICENSE). The speech recognition is [faster-whisper](https://github.com/SYSTRAN/faster-whisper).
 
 ## По-русски
 
