@@ -1,0 +1,20 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "tts-extra-speech"
+version = "0.1.0"
+description = "Finds speech in a synthesised recording that is not in its script"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.10"
+authors = [{name = "Dmitry Shmyrov"}]
+dependencies = ["faster-whisper>=1.0", "num2words>=0.5.13", "numpy"]
+
+[project.scripts]
+tts-extra-speech = "tts_extra_speech.cli:main"
+
+[dependency-groups]
+dev = ["pytest>=8"]
